@@ -1,0 +1,7 @@
+{
+  "name": "TubeMax AI - Organic YouTube Growth Suite",
+  "description": "A comprehensive AI-powered platform for YouTube creators to optimize retention, SEO, CTR, and audience engagement through data-driven AI analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
